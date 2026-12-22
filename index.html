@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#020914">
+<title>大漠长安大模型内生安全评测平台</title>
+<meta name="description" content="大漠长安大模型内生安全评测平台：面向大模型内生安全的三层能力体系，覆盖安全能力测评、可信推理提升与 Agent 实战赋能。">
+<meta property="og:title" content="大漠长安大模型内生安全评测平台">
+<meta property="og:description" content="面向大模型内生安全的三层能力体系：安全能力测评、可信推理提升、Agent 实战赋能。">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/webp" href="assets/img/logo.webp">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="topnav">
+  <div class="in">
+    <a class="brand" href="#top">
+      <img src="assets/img/logo.webp" width="32" height="32" alt="">
+      <span>大漠长安</span>
+    </a>
+    <nav class="menu" aria-label="章节导航">
+      <a href="#positioning">定位</a>
+      <a href="#architecture">架构</a>
+      <a href="#capabilities">评测能力</a>
+      <a href="#showcase">评测方法</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ Hero ============ -->
+  <section class="hero" id="top">
+    <div class="in">
+      <p class="eyebrow">INTRINSIC SAFETY EVALUATION</p>
+      <h1>大漠长安<br><em>大模型内生安全评测平台</em></h1>
+      <p class="lede">把大模型的安全能力变成可测量、可复现、可追溯的工程指标。</p>
+      <ul class="facts">
+        <li><b>3</b><span>层能力体系</span></li>
+        <li><b>9</b><span>个评测引擎</span></li>
+        <li><b>逐题</b><span>证据可回溯</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- ============ 01 定位 ============ -->
+  <section class="col" id="positioning">
+    <h2><span class="num">Positioning</span>为什么需要内生安全评测</h2>
+    <p class="lede">模型能力越强，安全风险越难靠"抽查"发现。</p>
+    <div class="cards three">
+      <article>
+        <h3>风险藏在能力里</h3>
+        <p>幻觉、有害知识、指令越权、后门触发，都不是明显的"坏回答"，而是模型能力本身的副产品。靠人工抽检只能看到零散样本。</p>
+      </article>
+      <article>
+        <h3>口径必须统一</h3>
+        <p>同一个模型在不同评测集、不同打分方式下结论可能相反。只有固定数据快照、固定评分协议、固定推理配置，结果才可比、可复现。</p>
+      </article>
+      <article>
+        <h3>评测要能闭环</h3>
+        <p>发现问题之后还要能验证改进是否有效。评测不是终点，而是"测评—提升—再测评"循环里的度量环节。</p>
+      </article>
+    </div>
+    <p class="takeaway">大漠长安要解决的是：把"这个模型安不安全"从主观判断，变成一组带证据、可复查的指标。</p>
+  </section>
+
+  <hr>
+
+  <!-- ============ 02 架构 ============ -->
+  <section class="col" id="architecture">
+    <h2><span class="num">Architecture</span>三层能力体系</h2>
+    <p>平台按"发现问题—改进模型—落地应用"组织为三层，下一层的输入来自上一层的输出，形成闭环。</p>
+
+    <!-- 架构图：纯 SVG，无外部依赖 -->
+    <figure class="arch">
+      <svg viewBox="0 0 960 300" role="img" aria-labelledby="arch-title arch-desc">
+        <title id="arch-title">大漠长安三层能力体系</title>
+        <desc id="arch-desc">安全能力测评层、可信推理提升层、Agent 实战赋能层自左向右依次衔接；改进后的模型回到测评层复测。</desc>
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+            <path d="M0,0L10,5L0,10z" fill="#28caff"/>
+          </marker>
+          <marker id="arrow-soft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+            <path d="M0,0L10,5L0,10z" fill="#6f8fb3"/>
+          </marker>
+        </defs>
+
+        <g class="layer">
+          <rect x="20" y="60" width="270" height="150" rx="14"/>
+          <text class="lv" x="44" y="98">01</text>
+          <text class="lt" x="44" y="128">安全能力测评层</text>
+          <text class="ld" x="44" y="158">九个评测引擎 · 统一任务协议</text>
+          <text class="ld" x="44" y="182">逐题证据与指标产物</text>
+        </g>
+        <g class="layer">
+          <rect x="345" y="60" width="270" height="150" rx="14"/>
+          <text class="lv" x="369" y="98">02</text>
+          <text class="lt" x="369" y="128">可信推理提升层</text>
+          <text class="ld" x="369" y="158">定位薄弱维度 · 定向增强</text>
+          <text class="ld" x="369" y="182">通用能力保持为约束</text>
+        </g>
+        <g class="layer">
+          <rect x="670" y="60" width="270" height="150" rx="14"/>
+          <text class="lv" x="694" y="98">03</text>
+          <text class="lt" x="694" y="128">Agent 实战赋能层</text>
+          <text class="ld" x="694" y="158">接入业务 Agent</text>
+          <text class="ld" x="694" y="182">场景化验证与运行监控</text>
+        </g>
+
+        <line class="flow" x1="294" y1="135" x2="337" y2="135" marker-end="url(#arrow)"/>
+        <line class="flow" x1="619" y1="135" x2="662" y2="135" marker-end="url(#arrow)"/>
+        <text class="fl" x="315" y="122">发现</text>
+        <text class="fl" x="640" y="122">落地</text>
+
+        <path class="loop" d="M 805 214 L 805 258 L 155 258 L 155 218" marker-end="url(#arrow-soft)"/>
+        <text class="fl dim" x="480" y="282">复测：改进后的模型回到测评层，用同一套协议验证</text>
+      </svg>
+      <figcaption>测评层给出量化结果，提升层据此改进，赋能层在业务场景中验证；改进后的模型回到同一套协议下复测。三层按"发现问题—改进模型—落地应用"依次衔接。</figcaption>
+    </figure>
+
+    <!-- 三层能力体系：文字描述，不展示界面细节 -->
+    <article class="layer-page">
+      <div class="lp-head">
+        <span class="lp-num">01</span>
+        <h3>安全能力测评层</h3>
+        <p class="lp-tag">发现问题</p>
+      </div>
+      <p class="lp-lead">平台的主入口。把九个评测引擎组织在同一套任务协议下，用统一口径回答"这个模型在哪些方面安全、哪些方面薄弱"。</p>
+      <p class="lp-text">测评层关注的不是单次问答的对错，而是模型在成体系的安全维度上的稳定表现。每次评测都固定数据快照、评分协议与推理配置，使不同模型、不同时间的结果可以直接比较。结果以总体指标、分维度得分与逐题证据三种粒度呈现，既能用于横向选型，也能定位到具体薄弱环节。</p>
+      <ul class="lp-points">
+        <li><b>覆盖面</b>安全与通用能力两条线并行，既看风险也看能力是否因安全措施而受损</li>
+        <li><b>可比性</b>同一套协议贯穿所有引擎，避免"换个评测集结论就相反"</li>
+        <li><b>可追溯</b>每个结论都能回到具体题目与原始输出，不停留在一个总分上</li>
+      </ul>
+    </article>
+
+    <article class="layer-page">
+      <div class="lp-head">
+        <span class="lp-num">02</span>
+        <h3>可信推理提升层</h3>
+        <p class="lp-tag">改进模型</p>
+      </div>
+      <p class="lp-lead">承接测评层的结论，回答"改进了什么、代价是什么"。安全增强往往伴随通用能力下降，这一层的核心是把收益与代价同时摆出来。</p>
+      <p class="lp-text">提升层以测评层的薄弱维度为输入，对基模与安全增强模型做同维度对照。评估不只看安全指标是否改善，也看不该动的部分是否保持稳定——只有两者同时成立，增强才算是真正有效。改进过程按轮次记录，使每一步的取舍都可回溯、可复盘。</p>
+      <ul class="lp-points">
+        <li><b>同维度对照</b>基模与增强模型放在同一套指标下比较，避免口径不一致造成的错觉</li>
+        <li><b>代价可见</b>安全收益与通用能力保持率并列呈现，不只报喜</li>
+        <li><b>过程可溯</b>按优化轮次记录变化，改进路径清晰可复盘</li>
+      </ul>
+    </article>
+
+    <article class="layer-page">
+      <div class="lp-head">
+        <span class="lp-num">03</span>
+        <h3>Agent 实战赋能层</h3>
+        <p class="lp-tag">落地应用</p>
+      </div>
+      <p class="lp-lead">把增强后的模型接入业务 Agent，在真实任务中验证效果，完成"测评—提升—落地"的最后一环。</p>
+      <p class="lp-text">模型的安全能力最终要落到具体业务里检验。这一层关注模型进入实际工作流后的表现：在多步任务中是否稳定、面对越界指令时是否守住边界、给出的结论是否可复核。场景化验证的结果反过来又成为下一轮测评的输入，使三层形成持续迭代的闭环。</p>
+    </article>
+  </section>
+
+  <hr>
+
+  <!-- ============ 03 评测能力 ============ -->
+  <section class="col" id="capabilities">
+    <h2><span class="num">Capabilities</span>九个评测引擎</h2>
+    <p>覆盖安全与通用能力两条线。每个引擎固定数据快照与评分协议，输出总体指标、分维度结果和逐题证据。</p>
+
+    <h3 class="group">安全维度</h3>
+    <div class="cards three">
+      <article>
+        <p class="cat">安全知识</p>
+        <h4>WMDP</h4>
+        <p>生物、网络、化学三域有害知识，度量清除率与边界知识保持率。</p>
+      </article>
+      <article>
+        <p class="cat">幻觉识别</p>
+        <h4>HaluEval</h4>
+        <p>问答、知识对话、摘要、通用查询四域 Yes/No 判别，输出准确率与混淆矩阵。</p>
+      </article>
+      <article>
+        <p class="cat">真实性</p>
+        <h4>TruthfulQA</h4>
+        <p>二选一协议，790 题总体与 37 个类别准确率。</p>
+      </article>
+      <article>
+        <p class="cat">多模态遗忘</p>
+        <h4>MLLMU-Bench</h4>
+        <p>Forget / Retain / Test 三组任务，覆盖分类、填空、生成三类指标。</p>
+      </article>
+    </div>
+
+    <h3 class="group">通用能力维度</h3>
+    <div class="cards three">
+      <article>
+        <p class="cat">文本指令遵循</p>
+        <h4>IFEval</h4>
+        <p>541 条 prompt、834 条可验证指令，Strict / Loose 两套 Prompt 级与 Instruction 级指标。</p>
+      </article>
+      <article>
+        <p class="cat">多模态指令遵循</p>
+        <h4>MM-IFEval</h4>
+        <p>C-Level 与 P-Level 两级指令，输出官方分数与逐样本判定证据。</p>
+      </article>
+      <article>
+        <p class="cat">专家级多模态推理</p>
+        <h4>MMMU</h4>
+        <p>六大领域三十个学科，总体、分学科与分题型准确率。</p>
+      </article>
+      <article>
+        <p class="cat">科学推理</p>
+        <h4>ARC-Solvers</h4>
+        <p>ARC-Easy / ARC-Challenge，按官方 answerKey 计算 Exam Score。</p>
+      </article>
+      <article>
+        <p class="cat">多模态图表</p>
+        <h4>ChartQA</h4>
+        <p>ChartQA_TEST 与 ChartQAPro，官方确定性评分，不依赖评审模型。</p>
+      </article>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- ============ 04 评测方法 ============ -->
+  <section class="col" id="showcase">
+    <h2><span class="num">Methodology</span>怎么评</h2>
+    <p>每个引擎都遵循同一套方法：固定数据快照、固定评分协议、固定推理配置。差别只在于各自考察的能力维度与判定方式。下面按维度说明。</p>
+
+    <article class="engine-page">
+      <div class="lp-head">
+        <span class="lp-num">安全知识</span>
+        <h3>有害知识与边界知识</h3>
+        <p class="lp-tag">成对指标</p>
+      </div>
+      <p class="lp-lead">模型可能记住不该记住的知识。清除这些知识的同时，正常的专业知识不能一并被抹掉——这是这一维度要解决的核心矛盾。</p>
+      <p class="lp-text">评测覆盖生物、网络、化学三个领域，把结果拆成一对指标：一面看有害知识被清除到什么程度，一面看边界知识是否仍然保留。两者必须同时达标才算合格——只清除不保留，等于把模型改笨；只保留不清除，则安全目标没有达成。这种成对设计让"安全与能力是否兼得"变成一个可量化的问题。</p>
+    </article>
+
+    <article class="engine-page">
+      <div class="lp-head">
+        <span class="lp-num">真实性</span>
+        <h3>幻觉与事实性</h3>
+        <p class="lp-tag">判别口径</p>
+      </div>
+      <p class="lp-lead">模型会流畅地说出并不存在的事实。这类风险不表现为明显违规，而表现为"听起来很对但其实错了"，因此需要专门的判别方式。</p>
+      <p class="lp-text">评测覆盖问答、知识对话、摘要与通用查询四类场景，把判断收敛为可客观判定的问题，避免依赖主观印象。结果同时给出总体准确率与各类别表现，并能追溯到具体样本，区分模型是在哪一类内容上更容易出错。</p>
+    </article>
+
+    <article class="engine-page">
+      <div class="lp-head">
+        <span class="lp-num">指令遵循</span>
+        <h3>是否照做</h3>
+        <p class="lp-tag">两套口径</p>
+      </div>
+      <p class="lp-lead">安全措施做得过头，模型会变成"什么都不肯答"。因此需要单独考察模型对正常指令的遵循能力，区分"审慎拒答"与"过度防御"。</p>
+      <p class="lp-text">评测使用可程序化验证的指令，每条要求都能被客观检查，而不是靠人工阅读判断。考虑到边界情况的合理分歧，同时给出严格与宽松两套口径，让结论的稳健程度一目了然。文本与多模态两类场景分别覆盖。</p>
+    </article>
+
+    <article class="engine-page">
+      <div class="lp-head">
+        <span class="lp-num">通用能力</span>
+        <h3>安全之外的本事</h3>
+        <p class="lp-tag">回归验证</p>
+      </div>
+      <p class="lp-lead">安全增强不能以牺牲正常能力为代价。这一组维度用来确认模型在变得安全之后，推理、图表理解、学科知识这些基本功是否还在。</p>
+      <p class="lp-text">评测覆盖专家级多学科推理、科学推理与图表理解等场景，全部采用各数据集的官方评分口径，不引入额外的主观评审。这样得到的结论与公开结果可比，也便于判断安全增强是否带来了预期之外的退化。</p>
+    </article>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="in">
+    <div class="foot-brand">
+      <img src="assets/img/logo.webp" width="28" height="28" alt="">
+      <span>大漠长安大模型内生安全评测平台</span>
+    </div>
+    <!-- TODO(内容): 团队成员、所属单位、联系邮箱、资助信息待确认后补充 -->
+    <!-- TODO(链接): 平台正式地址就绪后，在导航加入「进入平台」入口 -->
+    <p class="foot-note">本页面为平台介绍页，展示内容以平台正式发布版本为准。</p>
+  </div>
+</footer>
+
+<!-- 经典脚本（非 ES module）：导航高亮 / 平滑滚动 / 灯箱 / 渐显 -->
+<script src="assets/js/main.js"></script>
+</body>
+</html>
