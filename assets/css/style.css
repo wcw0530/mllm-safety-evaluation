@@ -472,6 +472,42 @@ figcaption b {
 .foot-brand img { border-radius: 6px; display: block; }
 .foot-note { margin: 0; font-size: 14px; color: var(--faint); }
 
+/* 联系方式 */
+.foot-contact {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--rule);
+}
+.foot-title {
+  margin: 0 0 14px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  color: var(--muted);
+}
+.foot-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 40px;
+}
+.foot-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 15px;
+}
+.fc-name {
+  color: var(--ink);
+  font-weight: 600;
+}
+.foot-list a {
+  font-family: var(--mono);
+  font-size: 14px;
+}
+
 /* ---------- 渐显（IntersectionObserver） ---------- */
 .reveal {
   opacity: 0;
